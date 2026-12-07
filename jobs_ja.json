@@ -19,33 +19,6 @@
     },
     {
         "type": "教員・研究員",
-        "position": "助教（教職員）",
-        "deadline": "2026年12月7日",
-        "posted": "2026年10月13日",
-        "department": "大学総合教育研究センターTL推進部門,大学総合教育研究センター",
-        "organization": "大学総合教育研究センター",
-        "url": "https://www.u-tokyo.ac.jp/content/400297681.pdf"
-    },
-    {
-        "type": "教員・研究員",
-        "position": "特任研究員（特定有期雇用教職員）",
-        "deadline": "2026年12月7日",
-        "posted": "2026年9月25日",
-        "department": "重力波観測研究施設,宇宙線研究所",
-        "organization": "宇宙線研究所",
-        "url": "https://www.u-tokyo.ac.jp/content/400296766.pdf"
-    },
-    {
-        "type": "教員・研究員",
-        "position": "助教（教職員）",
-        "deadline": "2026年12月7日※ただし採用者が決定次第、募集終了",
-        "posted": "2026年11月17日",
-        "department": "生物科学専攻生物化学講座(濡木研究室),理学系研究科・理学部",
-        "organization": "理学系研究科・理学部",
-        "url": "https://www.s.u-tokyo.ac.jp/ja/recruit/?id=2024"
-    },
-    {
-        "type": "教員・研究員",
         "position": "特任研究員（特定有期雇用教職員）",
         "deadline": "2026年12月7日※ただし採用者が決定次第、募集終了",
         "posted": "2026年11月4日",
@@ -286,15 +259,6 @@
         "department": "神経病理学教室,医学系研究科・医学部",
         "organization": "医学系研究科・医学部",
         "url": "https://www.m.u-tokyo.ac.jp/news/jobs/20261130.pdf"
-    },
-    {
-        "type": "事務系・技術系職員等",
-        "position": "技術補佐員（短時間勤務有期雇用教職員）",
-        "deadline": "2026年12月15日※ただし採用者が決定次第、募集終了",
-        "posted": "2026年11月24日",
-        "department": "微生物学教室,医学系研究科・医学部",
-        "organization": "医学系研究科・医学部",
-        "url": "https://www.m.u-tokyo.ac.jp/news/jobs/20261124.pdf"
     },
     {
         "type": "事務系・技術系職員等",
@@ -987,7 +951,16 @@
         "posted": "2026年12月4日",
         "department": "生物多様性・生態系サービス分野,先端科学技術研究センター",
         "organization": "先端科学技術研究センター",
-        "url": "https://www.u-tokyo.ac.jp/content/400302334.pdf"
+        "url": "https://www.u-tokyo.ac.jp/content/400302416.pdf"
+    },
+    {
+        "type": "事務系・技術系職員等",
+        "position": "事務補佐員（短時間勤務有期雇用教職員）",
+        "deadline": "2027年1月6日",
+        "posted": "2026年12月7日",
+        "department": "住宅都市再生研究センター,本部協創企画課",
+        "organization": "本部協創企画課",
+        "url": "https://www.u-tokyo.ac.jp/content/400302466.pdf"
     },
     {
         "type": "教員・研究員",
@@ -1402,6 +1375,15 @@
         "department": "構造生命機能工学分野 加藤研究室,先端科学技術研究センター",
         "organization": "先端科学技術研究センター",
         "url": "https://www.u-tokyo.ac.jp/content/400300331.pdf"
+    },
+    {
+        "type": "教員・研究員",
+        "position": "特任講師、特任助教または特任研究員（特定有期雇用教職員）",
+        "deadline": "2027年2月26日※ただし採用者が決定次第、募集終了",
+        "posted": "2026年12月7日",
+        "department": "情報基盤センター データ科学研究部門,本部情報戦略課",
+        "organization": "本部情報戦略課",
+        "url": "https://www.itc.u-tokyo.ac.jp/wp-content/uploads/2026/12/9bc26bff22675eeb81ec1b6f98db264c.pdf"
     },
     {
         "type": "事務系・技術系職員等",
